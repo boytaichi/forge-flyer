@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box;}
+  ::-webkit-scrollbar{display:none;}
+  html,body{width:1200px;height:630px;overflow:hidden;}
+  body{font-family:'Inter',sans-serif;background:#0B0B0B;color:#fff;-webkit-font-smoothing:antialiased;}
+  .card{width:1200px;height:630px;display:flex;align-items:center;padding:60px 70px;position:relative;overflow:hidden;}
+  .glow{position:absolute;top:-100px;right:-60px;width:500px;height:500px;background:radial-gradient(circle,rgba(181,68,47,0.25) 0%,transparent 60%);pointer-events:none;}
+  .left{flex:1;position:relative;z-index:1;}
+  .logo{display:flex;align-items:center;gap:12px;margin-bottom:28px;}
+  .logo svg{width:44px;height:44px;}
+  .logo span{font-size:24px;font-weight:700;}
+  h1{font-size:64px;font-weight:900;line-height:1.0;letter-spacing:-3px;margin-bottom:20px;}
+  h1 em{font-style:normal;color:#B5442F;}
+  p{font-size:22px;font-weight:400;color:#999;line-height:1.4;max-width:520px;}
+  .right{flex-shrink:0;margin-left:50px;position:relative;z-index:1;}
+  .features{display:flex;flex-direction:column;gap:14px;}
+  .feat{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:14px 18px;}
+  .feat .ico{font-size:22px;}
+  .feat span{font-size:17px;font-weight:700;color:#ddd;}
+  .url{position:absolute;bottom:50px;right:70px;font-size:20px;font-weight:700;color:#B5442F;z-index:1;}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="glow"></div>
+  <div class="left">
+    <div class="logo">
+      <svg viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="1024" height="1024" rx="230" fill="#141414"/>
+        <defs><radialGradient id="g" cx="50%" cy="60%" r="55%"><stop offset="0%" stop-color="#B5442F" stop-opacity="0.25"/><stop offset="100%" stop-color="#B5442F" stop-opacity="0"/></radialGradient></defs>
+        <rect width="1024" height="1024" rx="230" fill="url(#g)"/>
+        <g transform="translate(199,200) scale(1.69)"><path d="M195.103 0H69.15V49.359C69.15 61.366 59.418 71.1 47.415 71.1H0V197.05C0 294.223 78.753 373 175.854 373H301.807V323.641C301.807 311.677 311.539 301.942 323.543 301.942H371V175.994C370.957 78.777 292.204 0 195.103 0ZM301.593 279.9C301.593 291.907 291.861 301.642 279.858 301.642H85.698C76.695 301.642 69.364 294.352 69.364 285.303V93.057C69.364 81.05 79.096 71.315 91.1 71.315H285.302C294.305 71.315 301.636 78.648 301.636 87.654V279.9H301.593Z" fill="#B5442F"/></g>
+      </svg>
+      <span>Forge AI</span>
+    </div>
+    <h1>Your AI.<br>Your Memory.<br>Your <em>Privacy</em>.</h1>
+    <p>A personal AI that lives on your computer and remembers everything about you.</p>
+  </div>
+  <div class="right">
+    <div class="features">
+      <div class="feat"><div class="ico">🔒</div><span>100% Private</span></div>
+      <div class="feat"><div class="ico">🧠</div><span>Deep Memory</span></div>
+      <div class="feat"><div class="ico">💬</div><span>Every Platform</span></div>
+      <div class="feat"><div class="ico">💻</div><span>Works With Your Files</span></div>
+      <div class="feat"><div class="ico">⚡</div><span>Zero Setup</span></div>
+    </div>
+  </div>
+  <div class="url">forgeai.bot</div>
+</div>
+</body>
+</html>
